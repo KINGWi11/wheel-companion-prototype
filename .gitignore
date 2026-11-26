@@ -1,0 +1,6 @@
+.netlify/
+dist/
+node_modules/
+.DS_Store
+# team brief, kept out of the public repo
+Handoff - companion app prototype build.md
